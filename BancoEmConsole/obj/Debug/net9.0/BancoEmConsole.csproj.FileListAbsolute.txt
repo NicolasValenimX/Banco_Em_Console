@@ -1,0 +1,14 @@
+/home/nicolas/Documentos/BancoEmConsole/BancoEmConsole/bin/Debug/net9.0/BancoEmConsole
+/home/nicolas/Documentos/BancoEmConsole/BancoEmConsole/bin/Debug/net9.0/BancoEmConsole.deps.json
+/home/nicolas/Documentos/BancoEmConsole/BancoEmConsole/bin/Debug/net9.0/BancoEmConsole.runtimeconfig.json
+/home/nicolas/Documentos/BancoEmConsole/BancoEmConsole/bin/Debug/net9.0/BancoEmConsole.dll
+/home/nicolas/Documentos/BancoEmConsole/BancoEmConsole/bin/Debug/net9.0/BancoEmConsole.pdb
+/home/nicolas/Documentos/BancoEmConsole/BancoEmConsole/obj/Debug/net9.0/BancoEmConsole.GeneratedMSBuildEditorConfig.editorconfig
+/home/nicolas/Documentos/BancoEmConsole/BancoEmConsole/obj/Debug/net9.0/BancoEmConsole.AssemblyInfoInputs.cache
+/home/nicolas/Documentos/BancoEmConsole/BancoEmConsole/obj/Debug/net9.0/BancoEmConsole.AssemblyInfo.cs
+/home/nicolas/Documentos/BancoEmConsole/BancoEmConsole/obj/Debug/net9.0/BancoEmConsole.csproj.CoreCompileInputs.cache
+/home/nicolas/Documentos/BancoEmConsole/BancoEmConsole/obj/Debug/net9.0/BancoEmConsole.dll
+/home/nicolas/Documentos/BancoEmConsole/BancoEmConsole/obj/Debug/net9.0/refint/BancoEmConsole.dll
+/home/nicolas/Documentos/BancoEmConsole/BancoEmConsole/obj/Debug/net9.0/BancoEmConsole.pdb
+/home/nicolas/Documentos/BancoEmConsole/BancoEmConsole/obj/Debug/net9.0/BancoEmConsole.genruntimeconfig.cache
+/home/nicolas/Documentos/BancoEmConsole/BancoEmConsole/obj/Debug/net9.0/ref/BancoEmConsole.dll
